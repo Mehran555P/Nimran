@@ -1,28 +1,32 @@
-# A new team Project by wordpress. 
+# A New Team Project with WordPress
+This project was created by the **Nimran** Team for a bootcamp at **Part School**.
 
-This project made by **Nimran** team for a bootcamp from **Part school.**
+## General Idea:
+An online grocery store offering:
 
-## General idea:
++ 24/7 support
++ Special offers
++ Customer club
++ Exclusive discounts
 
-An **online grocery store** you have:
-+ 24/7 Support.
-+ Special offers.
-+ Customer club.
-+ Special discounts.
+This store is designed to make your life easier and help you save more time.
 
-This store make your life eiser and save more time for you.
+## Project Details:
+The project follows standard structures, including:
 
-## Some details:
- Project has standard structures like:
- + Dynamic header and footer.
- + Galery of products.
- + Details page for any product.
- + UI/UX.
++ Dynamic header and footer
++ Product gallery
++ Product details page
++ UI/UX design
 
-## About us:
+## About Us:
+The **Nimran** Team has two members:
 
-Nimran team has tow members:
-+ Mehran Hakimnia.
-+ Nima Rahmanzadeh.
++ Mehran Hakimnia
++ Nima Rahmanzadeh
 
-We work together for this project and will for anothers.
+We worked together on this project and plan to collaborate on future projects as well.
+
+##
+
+**Thank you for your attention.**
