@@ -1,0 +1,12 @@
+/*
+Theme Name: Nimran
+Theme URI: http://example.com
+Author: Mehran
+Description: قالب فروشگاهی اختصاصی
+Version: 1.0
+*/
+
+/* منو اصلی - دسکتاپ */
+ul.flex>li {
+    display: inline-block;
+}
